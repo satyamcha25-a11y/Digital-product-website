@@ -1,0 +1,8 @@
+{
+  "name": "FutureGen - Digital Product Hub",
+  "description": "A premium, futuristic marketplace for online courses, AI tools, templates, and digital assets with AI-powered recommendations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
